@@ -1,6 +1,8 @@
-# Oakland Ebonics Dilemma (oakebo) — revised dataset
-# Source sheets: oakebo-Instance, oakebo-triple
-# NOTE: dm: and oakebo: namespace URIs are placeholders because the workbook does not define final namespace URIs.
+# Oakland Ebonics Dilemma (oakebo) — feedback revision 2026-12-03
+# Based on uploaded TTL reconciled with GitHub main (30 instances / 48 core relations).
+# Generated from sheets: oakebo-Instance, oakebo-triple
+# Namespace URIs below are local/example namespaces for this course dataset.
+# If your class specifies official namespace URIs, replace only the prefix IRIs; the local names can stay the same.
 
 @prefix dm: <https://example.org/dilemma/> .
 @prefix oakebo: <https://example.org/oakebo/> .
@@ -267,6 +269,15 @@ dm:A00149 a dm:Claim ;
     dm:recordDate "2026-11-19"^^xsd:date ;
     dm:note """근거 기록물은 1996년 12월 23일 Los Angeles Times의 잭슨 비판 기사(A00131)이다. 시뮬레이션에서는 사용자가 선택하기 전 실제 역사 정보로 선행 공개하지 않는다."""@ko .
 
+dm:A00150 a dm:Claim ;
+    rdfs:label """오클랜드 교육위원회의 주장: 에보닉스를 고려한 교육은 학생들의 영어 습득을 돕기 위한 것이다"""@ko ;
+    dm:groupName """주장"""@ko ;
+    dm:remark """1996년 12월 18일 원 결의안은 아프리카계 미국 학생들의 기존 언어의 정당성과 풍부함을 존중하면서 영어 습득 및 숙달을 촉진하기 위한 교육 프로그램을 마련하도록 교육감에게 지시하였다. 이는 결의안에 명시된 교육 목적이며, 실제 교육 효과가 입증되었다는 의미는 아니다."""@ko ;
+    dm:dataset """oakebo""" ;
+    dm:recorder """수현"""@ko ;
+    dm:recordDate "2026-12-03"^^xsd:date ;
+    dm:note """근거: 원 결의안(A00120)의 교육감에 대한 프로그램 수립 및 시행 지시 조항. 원문은 1996년 12월 18일 채택되었으며 Education Week에 1997년 1월 15일 재게재되었다. 선택지 B의 합리성을 뒷받침하는 사전 근거로 활용하되, 잭슨이 실제로 B를 고려했다는 증거로 해석하지 않는다."""@ko .
+
 # -----------------------------------------------------------------------------
 # Core RDF triples
 # -----------------------------------------------------------------------------
@@ -318,9 +329,15 @@ dm:A00136 dm:precedes dm:A00135 .
 dm:A00135 dm:precedes dm:A00138 .
 dm:A00138 dm:precedes dm:A00140 .
 dm:A00122 dm:reports dm:A00140 .
+dm:A00121 dm:coinedTerm dm:A00126 .
+dm:A00150 dm:hasClaimant dm:A00124 .
+dm:A00150 dm:isAbout dm:A00126 .
+dm:A00120 dm:isEvidenceFor dm:A00150 .
+dm:A00150 dm:isReasonFor dm:A00130 .
+dm:A00147 dm:isReasonFor dm:A00129 .
 
 # -----------------------------------------------------------------------------
-# Triple remarks / provenance (RDF reification)
+# Triple provenance / relation remarks (standard RDF reification)
 # -----------------------------------------------------------------------------
 oakebo:statement001 a rdf:Statement ;
     rdf:subject dm:A00131 ;
@@ -703,5 +720,53 @@ oakebo:statement048 a rdf:Statement ;
     rdf:predicate dm:reports ;
     rdf:object dm:A00140 ;
     dm:remark """이 공식 기록은 1997년 1월 23일 열린 미국 상원 Ebonics 청문회의 내용을 기록한 문서이다."""@ko ;
+    dm:dataset """oakebo""" ;
+    dm:recorder """수현"""@ko .
+
+oakebo:statement049 a rdf:Statement ;
+    rdf:subject dm:A00121 ;
+    rdf:predicate dm:coinedTerm ;
+    rdf:object dm:A00126 ;
+    dm:remark """로버트 L. 윌리엄스는 1973년 Ebonics라는 용어를 창안한 인물이다. 기존 인스턴스 A00121의 인물 설명과 A00122에 수록된 윌리엄스의 진술을 근거 기록으로 참조한다."""@ko ;
+    dm:dataset """oakebo""" ;
+    dm:recorder """수현"""@ko .
+
+oakebo:statement050 a rdf:Statement ;
+    rdf:subject dm:A00150 ;
+    rdf:predicate dm:hasClaimant ;
+    rdf:object dm:A00124 ;
+    dm:remark """이 교육 목적을 원 결의안에 명시한 주체는 오클랜드 교육위원회이다."""@ko ;
+    dm:dataset """oakebo""" ;
+    dm:recorder """수현"""@ko .
+
+oakebo:statement051 a rdf:Statement ;
+    rdf:subject dm:A00150 ;
+    rdf:predicate dm:isAbout ;
+    rdf:object dm:A00126 ;
+    dm:remark """이 주장은 에보닉스를 고려한 교육 프로그램의 목적에 관한 것이다."""@ko ;
+    dm:dataset """oakebo""" ;
+    dm:recorder """수현"""@ko .
+
+oakebo:statement052 a rdf:Statement ;
+    rdf:subject dm:A00120 ;
+    rdf:predicate dm:isEvidenceFor ;
+    rdf:object dm:A00150 ;
+    dm:remark """1996년 12월 18일 원 결의안의 교육 프로그램 수립·시행 지시 조항은 학생들의 기존 언어를 존중하고 영어 습득과 숙달을 촉진한다는 목적을 명시한다."""@ko ;
+    dm:dataset """oakebo""" ;
+    dm:recorder """수현"""@ko .
+
+oakebo:statement053 a rdf:Statement ;
+    rdf:subject dm:A00150 ;
+    rdf:predicate dm:isReasonFor ;
+    rdf:object dm:A00130 ;
+    dm:remark """작업자 해석(선택 전 근거): 원 결의안에 명시된 교육적 목적은 논란이 되는 문구만으로 정책 전체를 판단하기 전에 실제 취지를 확인하는 선택 B의 합리성을 뒷받침한다. 잭슨이 실제로 B를 고려했다는 증거는 아니다."""@ko ;
+    dm:dataset """oakebo""" ;
+    dm:recorder """수현"""@ko .
+
+oakebo:statement054 a rdf:Statement ;
+    rdf:subject dm:A00147 ;
+    rdf:predicate dm:isReasonFor ;
+    rdf:object dm:A00129 ;
+    dm:remark """작업자 해석(선택 전 근거): 원 결의안의 언어적 지위에 관한 논란의 소지가 있는 표현은 그 표현에 즉시 문제를 제기하는 선택 A의 합리성을 뒷받침한다. 잭슨의 실제 발언이나 선택을 선행 공개하는 근거로 사용하지 않는다."""@ko ;
     dm:dataset """oakebo""" ;
     dm:recorder """수현"""@ko .
