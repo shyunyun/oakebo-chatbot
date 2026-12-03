@@ -155,3 +155,38 @@ Event (잭슨의 시카고 성명)
 ### 🔮 향후 과제 (Future Work)
 - 언어학자, 지역 사회 교육자, 학생 등 다양한 주체의 `Claim` 및 `Evidence` 추가 구축.
 - 수사적 상황(Rhetorical Situation)의 3요소(긴급한 필요, 청중, 제약)를 다각적으로 반영한 고도화된 수사적 딜레마 모델링 확장.
+
+## 13. References (참고문헌)
+
+본 프로젝트의 RDF 데이터셋은 Oakland Ebonics 논쟁 당시의 공식 결의안, 미국 상원 청문회 기록 및 언론 보도를 기반으로 구축되었습니다. 각 참고문헌은 데이터셋 내 Document 인스턴스와 연결되며, 역사적 사건과 주장의 근거로 활용됩니다.
+
+13.1. Official Documents (공식 문서)
+
+Oakland Board of Education. (1996, December 18). Resolution No. 9697-0063. Reprinted in Education Week, January 15, 1997. Original resolution — A00120
+
+Oakland Board of Education. (1997, January 15). Revised Oakland resolution on Ebonics. Reprinted in LINGUIST List, 8.56, January 19, 1997. Revised resolution — A00137
+
+U.S. Senate. (1997, January 23). Ebonics: Hearing before a subcommittee of the Committee on Appropriations, United States Senate, 105th Congress, first session (S. Hrg. 105-20). U.S. Government Printing Office. Hearing record — A00122
+
+13.2. Contemporary News Reports (당시 언론 보도)
+
+Times Wire Services. (1996, December 23). Jackson criticizes Oakland schools’ ‘Ebonics’ decision. Los Angeles Times. Article — A00131
+
+Associated Press. (1996, December 27). Rev. Jackson eases opposition to Ebonics. Los Angeles Times. Article — A00132
+
+Reuters. (1996, December 27). Jackson to meet in Oakland on language teaching. The Washington Post. Article — A00142
+
+Colvin, R. L. (1996, December 31). Oakland district says policy on Ebonics misunderstood. Los Angeles Times. Article — A00143
+
+위 자료에서 확인되는 역사적 사실 및 발언은 데이터셋에 기록하였으며, 작업자가 구성한 딜레마와 가상 선택지, 예상 장단점은 역사적 사실과 구분하여 기술하였습니다.
+
+## 14. AI Usage (AI 활용 내역)
+
+본 프로젝트는 데이터셋 구축 및 챗봇 설계 과정에서 생성형 AI를 보조 도구로 활용하였습니다.
+
+| AI 모델 및 버전 | 활용 목적 |
+| :--- | :--- |
+| OpenAI ChatGPT (GPT-6.2) | RDF 데이터 구조 검토, 인스턴스 및 트리플 수정안 검토, 시스템 프롬프트 검토 및 수정, 참고문헌 정리, README및 챗봇 화면 개인화의 첨삭과 정리 |
+| Google Gemini (모델 버전 기재) | RDF 데이터셋과 시스템 프롬프트를 기반으로 한 챗봇 응답 생성 및 대화 시뮬레이션 |
+
+AI가 생성한 내용은 작업자의 검토 및 수정 과정을 거쳐 반영하였습니다. 역사적 사실과 발언은 원문 자료를 근거로 기록하며, 작업자의 해석 및 가상 시뮬레이션은 역사적 사실과 구분하였습니다.
