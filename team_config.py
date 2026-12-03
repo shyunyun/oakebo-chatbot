@@ -39,4 +39,4 @@ EXHIBIT_MODE = True
 
 # 4. AI 사용 표기
 #    이 앱을 AI 도구로 변형했다면 무엇을 어떻게 했는지 적습니다. 화면 맨 아래에 표시됩니다.
-AI_USE_NOTE = ""                                # 예: "ChatGPT로 대화 상대 선택 버튼을 추가함"
+AI_USE_NOTE = "OpenAI ChatGPT(GPT-6.2)를 RDF 데이터 구조 및 인스턴스·트리플 수정안 검토, 시스템 프롬프트 검토 및 수정, 참고문헌 정리, README 및 챗봇 화면 개인화의 첨삭과 정리에 활용하였습니다. Google Gemini(gemini-3.8-flash)를 RDF 데이터셋과 시스템 프롬프트를 기반으로 한 챗봇 응답 생성 및 대화 시뮬레이션에 활용하였습니다."                                # 예: "ChatGPT로 대화 상대 선택 버튼을 추가함"
