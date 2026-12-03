@@ -17,8 +17,8 @@
 
 
 # 1. 화면에 보이는 이름과 소개
-APP_TITLE = "Oakland Ebonics Dillema"                 # 챗봇(화면) 제목
-APP_SUBTITLE = "Oakland Ebonics 논쟁과 그 중심에 서 있는 Jesse Jackson, 당신이라면 어떤 선택을 내리겠습니까??"            # 제목 아래 한 줄 소개
+APP_TITLE = "Oakland Ebonics Dilemma"                 # 챗봇(화면) 제목
+APP_SUBTITLE = "Oakland Ebonics 논쟁과 그 중심에 서 있는 Jesse Jackson. 당신이라면 어떤 선택을 내리겠습니까?"            # 제목 아래 한 줄 소개
 PAGE_ICON = "📜"                                # 브라우저 탭 아이콘 (이모지 하나)
 BOT_NAME = "해설자"                                # 대화 기록에 표시되는 챗봇 이름
 BOT_AVATAR = "🖋️"                                 # 챗봇 말풍선 아이콘 (이모지 하나, 비우면 기본 아이콘)
