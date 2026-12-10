@@ -102,7 +102,7 @@
 
 ## 9. Dataset Structure
 
-현재 구축된 데이터셋은 총 **30개 인스턴스(Instances)**와 **48개 트리플(Triples)**로 이루어져 있습니다.
+현재 구축된 데이터셋은 총 **31개 인스턴스(Instances)**와 **54개 핵심 관계 트리플(Triples)**로 이루어져 있습니다.
 
 ```text
 Dilemma (잭슨: 원 결의안을 바로 공개 비판할 것인가)
@@ -187,6 +187,6 @@ Colvin, R. L. (1996, December 31). Oakland district says policy on Ebonics misun
 | AI 모델 및 버전 | 활용 목적 |
 | :--- | :--- |
 | OpenAI ChatGPT (GPT-6.2) | RDF 데이터 구조 검토, 인스턴스 및 트리플 수정안 검토, 시스템 프롬프트 검토 및 수정, 참고문헌 정리, README및 챗봇 화면 개인화의 첨삭과 정리 |
-| Google Gemini (모델 버전 기재) | RDF 데이터셋과 시스템 프롬프트를 기반으로 한 챗봇 응답 생성 및 대화 시뮬레이션 |
+| Google Gemini (gemini-3.8-flash) | RDF 데이터셋과 시스템 프롬프트를 기반으로 한 챗봇 응답 생성 및 대화 시뮬레이션 |
 
 AI가 생성한 내용은 작업자의 검토 및 수정 과정을 거쳐 반영하였습니다. 역사적 사실과 발언은 원문 자료를 근거로 기록하며, 작업자의 해석 및 가상 시뮬레이션은 역사적 사실과 구분하였습니다.
