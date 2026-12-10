@@ -190,3 +190,13 @@ Colvin, R. L. (1996, December 31). Oakland district says policy on Ebonics misun
 | Google Gemini (gemini-3.8-flash) | RDF 데이터셋과 시스템 프롬프트를 기반으로 한 챗봇 응답 생성 및 대화 시뮬레이션 |
 
 AI가 생성한 내용은 작업자의 검토 및 수정 과정을 거쳐 반영하였습니다. 역사적 사실과 발언은 원문 자료를 근거로 기록하며, 작업자의 해석 및 가상 시뮬레이션은 역사적 사실과 구분하였습니다.
+
+## 15. Contributor (데이터 작업자)
+
+작업자: 윤수현
+
+담당 역할: 역사적 자료 조사, RDF 데이터셋 구성, 시스템 프롬프트 설계 및 수정, README 작성, 챗봇 화면 개인화 및 시험
+
+## 16. Repository Link Permission (저장소 링크 연결 허용 여부)
+
+강의자 저장소 링크 연결: 허용
