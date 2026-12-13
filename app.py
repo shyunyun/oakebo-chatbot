@@ -311,7 +311,7 @@ if GREETING and not ss.messages:
     ss.messages.append({"role": "assistant", "content": GREETING})
 
 for m in ss.messages:
-    with st.chat_message(m["role"], avatar=BOT_AVATAR if m["role"] == "assistant" else None):
+    with st.chat_message(m["role"], avatar=BOT_AVATAR if m["role"] == "assistant" else "⚖️"):
         st.markdown(m["content"])
 
 # ✏️ 추천 질문 버튼
